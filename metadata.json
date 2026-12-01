@@ -1,0 +1,6 @@
+{
+  "name": "Diário de Bordo de Operações",
+  "description": "Sistema de registro de deslocamentos, abastecimentos, alterações de rota e ocorrências de viaturas em operação com geração oficial de Diário de Bordo em PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
